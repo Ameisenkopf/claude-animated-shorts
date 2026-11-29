@@ -506,6 +506,7 @@ export const buildHall = (root: THREE.Object3D, dyn: Partial<Dyn>) => {
   // columns (cast shadows across the floor), plinths, benches, cases
   const cb = new Batch();
   for (const x of [HX - 7.6, HX + 7.6]) for (let z = -20; z <= 20; z += 8) {
+    if (x < HX && z === 12) continue; // the drawer bay: this column stood between the camera and the drawer
     const g = new THREE.CylinderGeometry(0.42, 0.48, HALL_H - 1.2, 16); cb.add(g, M.marble(), mat4(V(x, (HALL_H - 1.2) / 2 + 0.6, z)));
     boxAt(cb, V(x, 0.3, z), V(1.2, 0.6, 1.2), M.stone()); boxAt(cb, V(x, HALL_H - 0.3, z), V(1.25, 0.6, 1.25), M.stone());
   }

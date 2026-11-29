@@ -156,7 +156,7 @@ const S9b = (f: number) => dolly([BRIBE2_A[0] + 0.6, 1.6, BRIBE2_A[2] + 4.4], [B
 const S10a = (f: number) => dolly([PLUNGER[0] + 1.2, 1.4, PLUNGER[2] + 5.6], [PLUNGER[0] + 0.45, 1.15, PLUNGER[2] - 0.2], pushK(f, 966, 0.003, 0.006, 30), { fov: 40 });
 const S10b = (f: number) => dolly([PLUNGER[0] + 1.5, 3.2, PLUNGER[2] + 13], [PIT_B[0], 2.5, PIT_B[2]], pushK(f, 1010, 0.002), { fov: 46 });
 const S10c = (f: number) => dolly([CRATER_C[0] + 0.5, CRATER_C[1] + 1.55, CRATER_C[2] + 3.6], [CRATER_C[0], CRATER_C[1] + 1.3, CRATER_C[2]], pushK(f, 1043, 0.003, 0.006, 30), { fov: 40 });
-const S11a = (f: number) => dolly([HX + 8, 7.5, -22], [HX - 1, 2.5, 4], pushK(f, 1098, 0.0018), { fov: 48 });
+const S11a = (f: number) => dolly([HX + 4.2, 7.5, -22.5], [HX - 1, 2.5, 4], pushK(f, 1098, 0.0018), { fov: 48 });
 const S12a = (f: number) => dolly([PIT_B[0] + 7.5, 3.4, PIT_B[2] + 13.5], [PIT_B[0] + 0.3, -0.9, PIT_B[2] + 0.5], pushK(f, 1198, 0.002, 0.005, 30), { fov: 40, roll: 0.03 });
 const S13a = (f: number) => { const x = raceX(T(f)); return { pos: [x + 1.2, 1.5, RACE_Z + 7.5] as V3, look: [x + 1.2, 1.25, RACE_Z] as V3, fov: 42 }; };
 const S13b = (f: number) => { const x = raceX(T(f)); return { pos: [x + 6.5, 1.1, RACE_Z + 3.0] as V3, look: [x + 0.5, 1.2, RACE_Z] as V3, fov: 40, roll: -0.04 }; };
