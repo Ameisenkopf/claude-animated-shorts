@@ -1,0 +1,7 @@
+app/node_modules/
+app/out/
+tts/
+voice/take1/
+voice/raw.*
+voice/sil.txt
+*.mp4
