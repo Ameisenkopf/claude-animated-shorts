@@ -5,3 +5,6 @@ voice/take1/
 voice/raw.*
 voice/sil.txt
 *.mp4
+*.wav
+!voice/voice.wav
+audio/__pycache__/
