@@ -1,6 +1,6 @@
 #!/bin/bash
 # renders the whole short in chunks (each a separate process) then concatenates them
-set -e
+set -eo pipefail
 cd "$(dirname "$0")/.."
 export CHROME=$(ls -d /opt/pw-browsers/chromium_headless_shell-1243/*/chrome-headless-shell)
 SCALE=${SCALE:-1}; TAG=${TAG:-1080}
